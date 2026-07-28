@@ -11,7 +11,7 @@ on:
   workflow_dispatch: {}
 
 env:
-  DOCKERHUB_USER: mohamedadel1777
+  DOCKERHUB_USER: mohamedadel777
   IMAGE_NAME: ghaymah-exam-app
 
 jobs:
